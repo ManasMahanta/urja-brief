@@ -260,5 +260,17 @@
   "metric": "peakDemandMw",
   "direction": "above",
   "target": 221000
+ },
+ {
+  "id": "auto-peak-2026-W48",
+  "auto": true,
+  "madeOn": "2026-11-23",
+  "horizon": "By 2026-11-30",
+  "claim": "All-India demand met tops 193 GW at least once in the next 7 days.",
+  "basis": "Auto-generated from our sampling: daily peaks have reached about 193 GW over the last two weeks, so a similar high in the week ahead is the call.",
+  "resolvesOn": "2026-11-30",
+  "metric": "peakDemandMw",
+  "direction": "above",
+  "target": 193000
  }
 ]
