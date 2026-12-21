@@ -56,10 +56,10 @@
   "samples": 5
  },
  "2026-12-21": {
-  "peakMw": 162091,
-  "peakT": "2026-12-20T23:05:30.880Z",
+  "peakMw": 217926,
+  "peakT": "2026-12-21T02:04:09.382Z",
   "minMw": 159603,
-  "maxRePct": 3.55,
-  "samples": 2
+  "maxRePct": 4.14,
+  "samples": 3
  }
 }
