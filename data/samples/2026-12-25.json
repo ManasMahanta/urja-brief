@@ -12,5 +12,19 @@
    "other": 4090
   },
   "rePct": 8.93
+ },
+ {
+  "t": "2026-12-25T00:36:28.397Z",
+  "demandMw": 186477,
+  "mix": {
+   "thermal": 156806,
+   "gas": 1639,
+   "nuclear": 6391,
+   "hydro": 6375,
+   "renewable": 13297,
+   "storage": 4466,
+   "other": 4318
+  },
+  "rePct": 6.88
  }
 ]
