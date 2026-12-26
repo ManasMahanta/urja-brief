@@ -1,0 +1,16 @@
+[
+ {
+  "t": "2026-12-26T21:05:21.671Z",
+  "demandMw": 164320,
+  "mix": {
+   "thermal": 146291,
+   "gas": 1628,
+   "nuclear": 6437,
+   "hydro": 5288,
+   "renewable": 7119,
+   "storage": 13,
+   "other": 3971
+  },
+  "rePct": 4.17
+ }
+]
